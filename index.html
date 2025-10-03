@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="weather-app">
+        <h1>Búsqueda de Tiempo por Zona Horaria.</h1>
+        
+
+        <form id="cityForm">
+            <label for="cityInput" class="visually-hidden">Selecciona zona horaria</label>
+            <select id="cityInput" required>
+                <option value="" disabled selected>Selecciona un ejemplo</option>
+                <option value="America/New_York">America/New_York</option>
+                <option value="America/Los_Angeles">America/Los_Angeles</option>
+                <option value="America/Mexico_City">America/Mexico_City</option>
+                <option value="Europe/London">Europe/London</option>
+                <option value="Europe/Madrid">Europe/Madrid</option>
+                <option value="Asia/Tokyo">Asia/Tokyo</option>
+                <option value="Australia/Sydney">Australia/Sydney</option>
+            </select>
+            <button type="submit">Buscar Tiempo</button>
+        </form>
+
+        <p id="statusMessage" class="status-message">Estado: --</p>
+
+        <section id="weatherResult" class="result">
+        </section>
+    </main>
+    
+    <script type="module" src="app.js"></script> 
+    
+    <datalist id="ianaTimezones">
+        <option value="America/New_York">
+        <option value="America/Los_Angeles">
+        <option value="America/Mexico_City">
+        <option value="Europe/London">
+        <option value="Europe/Madrid">
+        <option value="Asia/Tokyo">
+        <option value="Australia/Sydney">
+    </datalist>
+</body>
+</html>
